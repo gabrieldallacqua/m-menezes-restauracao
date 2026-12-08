@@ -1,0 +1,14 @@
+{
+  "name": "m-menezes-restauracao",
+  "version": "2.0.0",
+  "description": "Website reformulado para M. Menezes - Restauração e Reparos em Valinhos - SP",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/verify.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

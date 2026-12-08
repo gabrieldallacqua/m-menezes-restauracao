@@ -1,0 +1,19 @@
+{
+  "nome": "M. Menezes – Restauração e Reparos",
+  "cidade": "Valinhos - SP",
+  "endereco": "Jardim Pinheiros, Valinhos - SP",
+  "horario": "Segunda a Sexta, 08:00 às 18:00 | Sábado, 08:00 às 13:00",
+  "whatsapp": "5519999999999",
+  "telefoneExibicao": "(19) 99999-9999",
+  "tema": {
+    "fundo": "#F6F3EC",
+    "superficie": "#EFECE4",
+    "card": "#FFFFFF",
+    "texto": "#272A29",
+    "textoSuave": "#5A5E5C",
+    "destaque": "#1E3A2F",
+    "destaqueHover": "#152B22",
+    "dourado": "#B8924A",
+    "borda": "#DDD6C7"
+  }
+}
